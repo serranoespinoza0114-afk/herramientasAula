@@ -1,0 +1,17 @@
+{
+  "name": "Así aprendemos · Herramientas de clase",
+  "short_name": "Así aprendemos",
+  "description": "Herramientas de clase para pantallas interactivas: selector, equipos, temporizador, ruido, calendario y más.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#F4F7F6",
+  "theme_color": "#12706A",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

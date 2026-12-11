@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Así aprendemos · Herramientas de clase</title>
+<meta name="claude:search" content="Aplicación web de herramientas de clase para pantallas interactivas de aula. Incluye selector de estudiantes, equipos al azar, preguntas, medidor de ruido, semáforo, símbolos de trabajo, agenda con temporizador, marcador, concurso de repaso, relojes, ventana web y calendario escolar, en ventanas flotantes. Parecida a Classroomscreen.">
+<meta name="theme-color" content="#12706A">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="stage">
+  <header id="top"></header>
+  <div id="body">
+    <main id="main">
+      <div id="bg" aria-hidden="true"></div>
+      <section id="home"></section>
+      <div id="windows"></div>
+      <div id="dock"></div>
+    </main>
+    <aside id="cal"></aside>
+  </div>
+  <div id="admin" hidden></div>
+  <div id="layer"></div>
+</div>
+<noscript>Esta aplicación necesita JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
