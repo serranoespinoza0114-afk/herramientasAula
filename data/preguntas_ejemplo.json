@@ -1,0 +1,82 @@
+[
+ {
+  "category": "Matemática",
+  "text": "¿Cuánto es 7 × 8?",
+  "answer": "56"
+ },
+ {
+  "category": "Matemática",
+  "text": "¿Cuántos lados tiene un hexágono?",
+  "answer": "6"
+ },
+ {
+  "category": "Matemática",
+  "text": "¿Cuál es la mitad de 3/4?",
+  "answer": "3/8"
+ },
+ {
+  "category": "Matemática",
+  "text": "¿Cuántos grados suman los ángulos internos de un triángulo?",
+  "answer": "180°"
+ },
+ {
+  "category": "Ciencias",
+  "text": "¿Cuál es el planeta más grande del sistema solar?",
+  "answer": "Júpiter"
+ },
+ {
+  "category": "Ciencias",
+  "text": "¿Cuál es la fórmula química del agua?",
+  "answer": "H₂O"
+ },
+ {
+  "category": "Ciencias",
+  "text": "¿Qué gas absorben las plantas para hacer la fotosíntesis?",
+  "answer": "Dióxido de carbono (CO₂)"
+ },
+ {
+  "category": "Ciencias",
+  "text": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+  "answer": "206"
+ },
+ {
+  "category": "Estudios Sociales",
+  "text": "¿Cuál es la capital de Costa Rica?",
+  "answer": "San José"
+ },
+ {
+  "category": "Estudios Sociales",
+  "text": "¿En qué año se abolió el ejército en Costa Rica?",
+  "answer": "1948"
+ },
+ {
+  "category": "Estudios Sociales",
+  "text": "¿Cuántas provincias tiene Costa Rica?",
+  "answer": "7"
+ },
+ {
+  "category": "Estudios Sociales",
+  "text": "¿Qué se conmemora el 25 de julio?",
+  "answer": "La Anexión del Partido de Nicoya"
+ },
+ {
+  "category": "Español",
+  "text": "¿Cuál es el sinónimo de «veloz»?",
+  "answer": "Rápido"
+ },
+ {
+  "category": "Español",
+  "text": "¿Qué tipo de palabra es «correr»?",
+  "answer": "Un verbo"
+ },
+ {
+  "category": "Español",
+  "text": "¿Cuántas sílabas tiene «mariposa»?",
+  "answer": "4"
+ },
+ {
+  "category": "Español",
+  "text": "¿Cuál es el plural de «lápiz»?",
+  "answer": "Lápices"
+ }
+]

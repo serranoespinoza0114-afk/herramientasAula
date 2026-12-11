@@ -1,0 +1,412 @@
+[
+ {
+  "section": "Todas",
+  "start": "2027-02-08",
+  "end": "2027-02-26",
+  "title": "Gestión educativa y capacitación docente",
+  "type": "Capacitación docente",
+  "image": "capacitacion",
+  "description": "Sin estudiantes. Planificación y organización del curso.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-01",
+  "end": null,
+  "title": "Inicio del curso lectivo",
+  "type": "Actividad institucional",
+  "image": "bienvenida",
+  "description": "Primer día de clases con estudiantes.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-02",
+  "end": "2027-03-05",
+  "title": "Pruebas nacionales diagnósticas (primaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo primaria.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-15",
+  "end": "2027-03-19",
+  "title": "Pruebas nacionales diagnósticas (secundaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo secundaria.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-20",
+  "end": null,
+  "title": "Batalla de Santa Rosa",
+  "type": "Efeméride",
+  "image": "acto_civico",
+  "description": "Acto cívico. Cae sábado: la institución define el día del acto.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-25",
+  "end": null,
+  "title": "Jueves Santo",
+  "type": "Feriado",
+  "image": "feriado",
+  "description": "Feriado de pago obligatorio.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-03-26",
+  "end": null,
+  "title": "Viernes Santo",
+  "type": "Feriado",
+  "image": "feriado",
+  "description": "Feriado de pago obligatorio.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-04-11",
+  "end": null,
+  "title": "Batalla de Rivas – Juan Santamaría",
+  "type": "Feriado",
+  "image": "acto_civico",
+  "description": "Feriado y acto cívico. Cae domingo: la institución define el día del acto.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-04-19",
+  "end": null,
+  "title": "Día de la Persona Indígena Costarricense",
+  "type": "Efeméride",
+  "image": "dia_indigena",
+  "description": "Acto cívico.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-04-23",
+  "end": null,
+  "title": "Día del Libro",
+  "type": "Efeméride",
+  "image": "dia_libro",
+  "description": "Acto cívico.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-05-01",
+  "end": null,
+  "title": "Día del Trabajador",
+  "type": "Feriado",
+  "image": "feriado",
+  "description": "Cae sábado.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-05-19",
+  "end": null,
+  "title": "Prueba nacional de escritura (secundaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo secundaria.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-06-02",
+  "end": null,
+  "title": "Prueba nacional de escritura (primaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo primaria.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-06-07",
+  "end": "2027-06-11",
+  "title": "Pruebas de lenguas extranjeras (CTP y privados)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Colegios técnicos profesionales e instituciones privadas.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-06-14",
+  "end": "2027-07-02",
+  "title": "Pruebas de lenguas extranjeras (colegios académicos)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Colegios académicos.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-06-15",
+  "end": null,
+  "title": "Día del Árbol",
+  "type": "Efeméride",
+  "image": "dia_arbol",
+  "description": "Acto cívico.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-07-02",
+  "end": null,
+  "title": "Cierre del I periodo",
+  "type": "Actividad institucional",
+  "image": "entrega_notas",
+  "description": "Entrega de calificaciones e informes de logro. La institución define el día de entrega.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-07-04",
+  "end": null,
+  "title": "Pablo Presbere, héroe nacional y defensor de los pueblos indígenas",
+  "type": "Efeméride",
+  "image": "acto_civico",
+  "description": "Acto cívico. Cae domingo: la institución define el día del acto.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-07-05",
+  "end": "2027-07-16",
+  "title": "Vacaciones de medio año",
+  "type": "Vacaciones",
+  "image": "vacaciones",
+  "description": "",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-07-19",
+  "end": null,
+  "title": "Inicio del II periodo",
+  "type": "Actividad institucional",
+  "image": "bienvenida",
+  "description": "Regreso a clases.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-07-25",
+  "end": null,
+  "title": "Anexión del Partido de Nicoya",
+  "type": "Feriado",
+  "image": "acto_civico",
+  "description": "Feriado y acto cívico. Cae domingo: la institución define el día del acto.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-08-01",
+  "end": null,
+  "title": "Día Nacional de la Ciencia y la Tecnología",
+  "type": "Efeméride",
+  "image": "feria_cientifica",
+  "description": "Cae domingo.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-08-02",
+  "end": null,
+  "title": "Día de la Virgen de los Ángeles",
+  "type": "Feriado",
+  "image": "feriado",
+  "description": "Pago no obligatorio. Confirme si hay lecciones.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-08-15",
+  "end": null,
+  "title": "Día de la Madre",
+  "type": "Feriado",
+  "image": "feriado",
+  "description": "Cae domingo.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-08-31",
+  "end": null,
+  "title": "Día de la Persona Negra y la Cultura Afrocostarricense",
+  "type": "Feriado",
+  "image": "efemeride",
+  "description": "Pago no obligatorio. Confirme si hay lecciones.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-08-31",
+  "end": null,
+  "title": "Día de la Fundación de la República",
+  "type": "Efeméride",
+  "image": "acto_civico",
+  "description": "Acto cívico. Coincide con el Día de la Persona Negra.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-08",
+  "end": "2027-09-15",
+  "title": "Semana Cívica",
+  "type": "Efeméride",
+  "image": "acto_civico",
+  "description": "Fechas tomadas del calendario 2025 (8 al 15 de setiembre). Confirme las de 2027 con el MEP.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-09",
+  "end": null,
+  "title": "Día de la Niña y el Niño",
+  "type": "Efeméride",
+  "image": "dia_nino",
+  "description": "",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-13",
+  "end": "2027-09-14",
+  "title": "Recorrido de la Antorcha de la Independencia",
+  "type": "Efeméride",
+  "image": "antorcha",
+  "description": "Recorrido de estudiantes desde Peñas Blancas hasta Cartago.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-14",
+  "end": null,
+  "title": "Desfile de faroles",
+  "type": "Efeméride",
+  "image": "faroles",
+  "description": "Lugar y hora los define la dirección de la institución.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-15",
+  "end": null,
+  "title": "Día de la Independencia",
+  "type": "Feriado",
+  "image": "acto_civico",
+  "description": "Feriado de pago obligatorio.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-09-20",
+  "end": "2027-09-24",
+  "title": "Pruebas nacionales sumativas (CTP)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Colegios técnicos profesionales.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-10-12",
+  "end": null,
+  "title": "Día del Encuentro de Culturas",
+  "type": "Efeméride",
+  "image": "cultura",
+  "description": "No es feriado desde 2020. Se conmemora en los centros educativos.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-10-12",
+  "end": "2027-10-15",
+  "title": "Pruebas nacionales sumativas (primaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo primaria.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-10-25",
+  "end": "2027-10-29",
+  "title": "Pruebas nacionales sumativas (secundaria)",
+  "type": "Evaluación",
+  "image": "examen",
+  "description": "Solo secundaria.",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-11-22",
+  "end": null,
+  "title": "Día del Maestro",
+  "type": "Efeméride",
+  "image": "dia_maestro",
+  "description": "",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-11-30",
+  "end": null,
+  "title": "Último día de lecciones",
+  "type": "Actividad institucional",
+  "image": "fiesta",
+  "description": "",
+  "countdown": true
+ },
+ {
+  "section": "Todas",
+  "start": "2027-12-01",
+  "end": null,
+  "title": "Abolición del Ejército",
+  "type": "Feriado",
+  "image": "acto_civico",
+  "description": "Feriado de pago no obligatorio y acto cívico. Fuera del periodo de lecciones.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-12-02",
+  "end": null,
+  "title": "Fiesta de la Alegría",
+  "type": "Actividad institucional",
+  "image": "fiesta",
+  "description": "",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-12-02",
+  "end": "2027-12-08",
+  "title": "Matrícula, entrega de notas y graduaciones",
+  "type": "Actividad institucional",
+  "image": "matricula",
+  "description": "Cada institución define los días exactos de cada actividad.",
+  "countdown": false
+ },
+ {
+  "section": "Todas",
+  "start": "2027-12-08",
+  "end": null,
+  "title": "Cierre del curso para personal docente y administrativo",
+  "type": "Actividad institucional",
+  "image": "evento",
+  "description": "",
+  "countdown": false
+ }
+]
